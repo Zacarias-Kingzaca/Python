@@ -13,7 +13,7 @@ class Livro:
         return f"Você acabou de abrir o livro {self.titulo} que tem {self.paginas} paginas no total, você está na pagina 1."
 
     def avancar_paginas(self, page):
-        num_pagina = 1
+        num_pagina = 1 
         for p in range(page):
             num_pagina =+ 1
             print(f"Você avançou {num_pagina} paginas.")
