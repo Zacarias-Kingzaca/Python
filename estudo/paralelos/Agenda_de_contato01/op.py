@@ -4,14 +4,15 @@ def limpar_tela():
     console.clear()
 limpar_tela()
 from rich import print
+from os import system
 
 def op():   
     while True:
-        op = input("Desejas voltar para o menu principla[ Sim(S) / Não(N) ]: ").strip().upper()
-        if op == ["SIM", "S"]:
+        op = input("Desejas voltar para o menu principla [ Sim(S) / Não(N) ]: ").strip().upper()
+        if op in ["SIM", "S"]:
             limpar_tela()
             break
-        elif op == ["Não", "N"]:
+        elif op in ["Não", "N"]:
             limpar_tela()
             exit()
         else:
