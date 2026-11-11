@@ -4,7 +4,7 @@ system("cls")
 
 class Cafeteria(ABC):
     def preparar(self):
-        pass
+         return f"---- Iniciando o preparo----\n{self.ferver_agua()}\n{self.misturar()}\n{self.servir()}\n----Bebida pronta----"
 
     def ferver_agua(self):
         return "1 . Fervendo água a 100 gruas celsius."
@@ -25,8 +25,6 @@ class Cafe(Cafeteria):
     def servir(self):
         return "3 . Servindo em Xícara pequena."
 
-    def preparar(self):
-        return f"---- Iniciando o preparo----\n{self.ferver_agua()}\n{self.misturar()}\n{self.servir()}\n----Bebida Pronta----"
 
 class Leite(Cafeteria):
     def misturar(self):
@@ -35,8 +33,6 @@ class Leite(Cafeteria):
     def servir(self):
         return "3 . Servindo na caneca grande, já com café."
 
-    def preparar(self):
-        return f"---- Iniciando o preparo----\n{self.ferver_agua()}\n{self.misturar()}\n{self.servir()}\n----Bebida Pronta----"
 
 
 class Cha(Cafeteria):
@@ -46,8 +42,6 @@ class Cha(Cafeteria):
     def servir(self):
         return "3 . Servindo com canela na porcelana com limão."
 
-    def preparar(self):
-        return f"---- Iniciando o preparo----\n{self.ferver_agua()}\n{self.misturar()}\n{self.servir()}\n----Bebida pronta----"
 
 
 bebida = Leite()
