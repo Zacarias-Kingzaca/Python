@@ -8,7 +8,8 @@ def limpar():
 def main():
     limpar()
     t = Termostrato()
-    inspect(t, private=True, methods=True)
+    t.temperatura = 21
+    print(f"A temperatura atual é de {t.ftemperatura}.")
 
 if __name__ == "__main__":
     main()

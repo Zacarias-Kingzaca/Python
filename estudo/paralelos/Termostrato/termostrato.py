@@ -1,12 +1,23 @@
 class Termostrato:
-    def __init__(self, temperatura="24"):
-        self.__temperatura = temperatura
-        self.ftemperatura = f"{temperatura} ºC"
+    def __init__(self):
+        self.__temperatura = 24
+
 
     @property
-    def _Termostrato__temperatura(self):
+    def temperatura(self):
         return self.__temperatura
 
-    @_Termostrato__temperatura.setter
-    def temperatura(self, temperatura):
-        self.__temperatura = temperatura
+    @temperatura.setter
+    def temperatura(self, valor):
+        if valor % 1 != 0:
+            raise ValueError(f"A temperatura {valor}ºC é inválida.")
+        if valor < 16:
+            self.__temperatura = 16
+        elif valor > 30:
+            self.__temperatura = 30
+        else:
+            self.__temperatura = valor
+
+    @property
+    def ftemperatura(self):
+        return f"{self.__temperatura}ºC"
